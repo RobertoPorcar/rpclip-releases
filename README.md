@@ -25,6 +25,8 @@ telemetry. Interface in English, Spanish and French.
 - **To-do lists** in the notes tree: tasks with a checkbox, priority, type, start and due dates
   and time spent, plus notes for each task. Sort by any column; overdue tasks show in red and
   lists with pending tasks show their count in bold.
+- **Search** (Ctrl+Shift+F) across note names, note text and tasks, ignoring case and accents;
+  Next / Previous (F3) walk through every match in the main window.
 - **Text tools**: sort, remove duplicates, remove blank lines, trim, change case.
 - **Tray icon, start with Windows, global shortcut to show it** (Ctrl+. by default).
 
