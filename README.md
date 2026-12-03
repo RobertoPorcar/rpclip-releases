@@ -4,9 +4,7 @@ rpclip keeps everything you copy, lets you store snippets in 26 cells (A–Z) an
 automation scripts. A single portable `.exe` (under 1 MB), no installer, no internet connection, no
 telemetry. Interface in English, Spanish and French.
 
-> [Download the latest version](../../releases/latest) · Windows 10 / 11, 64-bit · [Página en español](https://scraper.es/rpclip/)
-
-![rpclip window: captured text on the left, recent copies and cells A–Z on the right](img/rpclip-ventana.png)
+> [Download the latest version](../../releases/latest) · Windows 10 / 11, 64-bit
 
 ## Features
 
@@ -21,6 +19,9 @@ telemetry. Interface in English, Spanish and French.
   clipboard. Uses the OCR built into Windows, nothing is sent anywhere.
 - **Line by line pasting**: Ctrl+Alt+Down pastes the current line and prepares the next one;
   Ctrl+Alt+Left/Right moves through the captured lines.
+- **Notes tree** (F9): a side panel with notes and sub-notes, saved automatically as Markdown
+  files in the `notas` folder. Reorder them with the right-click menu or by dragging; optional
+  icons from your own `iconos` folder.
 - **Text tools**: sort, remove duplicates, remove blank lines, trim, change case.
 - **Tray icon, start with Windows, global shortcut to show it** (Ctrl+. by default).
 
@@ -31,8 +32,8 @@ Press F1 in rpclip for the full manual.
 1. Download `rpclip-win64.zip` from [Releases](../../releases/latest).
 2. Unzip it into any folder (for example `C:\Tools\rpclip`) and run `rpclip.exe`.
 
-rpclip is portable: its settings (`rpclip.ini`) and your cells (`rpclip-celdas.txt`) are saved
-next to the exe. To uninstall, untick *Options > Start with Windows* and delete the folder.
+rpclip is portable: its settings (`rpclip.ini`), your cells (`rpclip-celdas.txt`) and your notes
+(`notas` folder) are saved next to the exe. To uninstall, untick *Options > Start with Windows* and delete the folder.
 
 **"Windows protected your PC"**: the exe is not digitally signed yet, so SmartScreen may warn the
 first time. Click *More info > Run anyway*.
@@ -40,7 +41,7 @@ first time. Click *More info > Run anyway*.
 ## Privacy
 
 Everything stays on your computer. The history is kept in memory and is lost when rpclip closes;
-only the cells you save are written to disk, as plain text.
+only the cells and notes you save are written to disk, as plain text.
 
 ---
 
@@ -53,4 +54,4 @@ ejecuta `rpclip.exe`. Pulsa F1 para ver el manual.
 
 ---
 
-rpclip © R. Porcar. Free to use, see [LICENSE.txt](LICENSE.txt). Third-party licenses: `THIRD-PARTY-NOTICES.txt` in the download.
+rpclip © R. Porcar. Third-party licenses: see `THIRD-PARTY-NOTICES.txt` in the download.
