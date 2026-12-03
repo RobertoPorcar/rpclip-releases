@@ -22,6 +22,9 @@ telemetry. Interface in English, Spanish and French.
 - **Notes tree** (F9): a side panel with notes and sub-notes, saved automatically as Markdown
   files in the `notas` folder. Reorder them with the right-click menu or by dragging; optional
   icons from your own `iconos` folder.
+- **To-do lists** in the notes tree: tasks with a checkbox, priority, type, start and due dates
+  and time spent, plus notes for each task. Sort by any column; overdue tasks show in red and
+  lists with pending tasks show their count in bold.
 - **Text tools**: sort, remove duplicates, remove blank lines, trim, change case.
 - **Tray icon, start with Windows, global shortcut to show it** (Ctrl+. by default).
 
