@@ -23,8 +23,11 @@ telemetry. Interface in English, Spanish and French.
   files in the `notas` folder. Reorder them with the right-click menu or by dragging; optional
   icons from your own `iconos` folder.
 - **To-do lists** in the notes tree: tasks with a checkbox, priority, type, start and due dates
-  and time spent, plus notes for each task. Sort by any column; overdue tasks show in red and
-  lists with pending tasks show their count in bold.
+  and time spent, plus notes for each task. Sort by any column; a *Days left* column counts down to
+  the due date, overdue tasks show in red and lists with pending tasks show their count in bold.
+- **Attachments**: drag files from Explorer (or paste them) onto a note or a task; they are
+  stored next to it in the `notas` folder. Drag them out or copy them to get a copy; tasks with
+  attachments show a paperclip.
 - **Search** (Ctrl+Shift+F) across note names, note text and tasks, ignoring case and accents;
   Next / Previous (F3) walk through every match in the main window.
 - **Text tools**: sort, remove duplicates, remove blank lines, trim, change case.
